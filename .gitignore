@@ -6,15 +6,11 @@ venv/
 env/
 __pycache__/
 *.py[cod]
-*.pyo
 .ipynb_checkpoints/
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
-*.log
-*.tmp
 *.db
 *.sqlite
 *.sqlite3
 *.pdf
+*.log
