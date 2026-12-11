@@ -34,7 +34,7 @@ unstructured
 arxiv
 wikipedia
 duckduckgo_search==5.3.1b1
-youtube_transcript_api
+youtube-transcript-api
 pytube
 
 # Database and data processing
@@ -48,4 +48,4 @@ validators==0.28.1
 numexpr
 sympy
 
-huggingface_hub
+gradio
