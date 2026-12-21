@@ -1,0 +1,62 @@
+
+# LangChain ecosystem
+langchain
+langchain-classic
+langchain-community
+langchain-openai
+langchain-groq
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+
+# LLM providers and integrations
+openai
+ollama
+huggingface-hub
+
+# Vector databases and embeddings
+chromadb
+faiss-cpu
+sentence-transformers
+
+# Application framework
+streamlit
+python-dotenv
+ipykernel
+
+# Document processing
+pypdf
+pymupdf
+beautifulsoup4
+unstructured
+
+# Search and information retrieval
+# Search and information retrieval
+arxiv
+wikipedia
+duckduckgo_search==5.3.1b1
+youtube-transcript-api
+pytube
+# Database and data processing
+duckdb
+pandas
+mysql-connector-python
+SQLAlchemy
+
+# Utilities and mathematical tools
+validators==0.28.1
+numexpr
+sympy
+
+gradio
+python-dotenv
+
+langchain-core
+langchain-classic
+langchain-community
+langchain-groq
+
+ddgs
+arxiv
+wikipedia
+spaces

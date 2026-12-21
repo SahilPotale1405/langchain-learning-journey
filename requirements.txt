@@ -31,12 +31,12 @@ beautifulsoup4
 unstructured
 
 # Search and information retrieval
+# Search and information retrieval
 arxiv
 wikipedia
 duckduckgo_search==5.3.1b1
 youtube-transcript-api
 pytube
-
 # Database and data processing
 duckdb
 pandas
@@ -49,3 +49,18 @@ numexpr
 sympy
 
 gradio
+python-dotenv
+
+langchain-core
+langchain-classic
+langchain-community
+langchain-groq
+
+ddgs
+arxiv
+wikipedia
+spaces
+
+
+boto3
+awscli
