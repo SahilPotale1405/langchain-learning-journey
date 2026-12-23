@@ -64,3 +64,6 @@ spaces
 
 boto3
 awscli
+langchain_nvidia_ai_endpoints
+crewai
+crewai_tools
